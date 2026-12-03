@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:00:19.284192Z",
+  "updated": "2026-12-03T19:27:04.884428Z",
   "events": [
     {
       "start": "2026-12-02",
@@ -62,38 +62,8 @@
       "summary": "Reserved"
     },
     {
-      "start": "2026-12-22",
-      "end": "2026-12-23",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "summary": "Airbnb (Not available)"
-    },
-    {
       "start": "2027-01-15",
       "end": "2027-01-18",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-01-21",
-      "end": "2027-01-22",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-01-24",
-      "end": "2027-01-25",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-01-28",
-      "end": "2027-01-29",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-01-31",
-      "end": "2027-02-01",
       "summary": "Airbnb (Not available)"
     },
     {
@@ -102,38 +72,8 @@
       "summary": "Airbnb (Not available)"
     },
     {
-      "start": "2027-04-08",
-      "end": "2027-04-09",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-05-06",
-      "end": "2027-05-07",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-05-09",
-      "end": "2027-05-10",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-06-28",
-      "end": "2027-06-29",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-07-26",
-      "end": "2027-07-27",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-08-01",
-      "end": "2027-08-02",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-12-02",
-      "end": "2027-12-03",
+      "start": "2027-12-03",
+      "end": "2027-12-04",
       "summary": "Airbnb (Not available)"
     }
   ]
