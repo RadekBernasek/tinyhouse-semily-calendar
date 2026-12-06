@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:17:03.032085Z",
+  "updated": "2026-12-06T02:13:15.719957Z",
   "events": [
     {
       "start": "2026-12-02",
@@ -67,6 +67,11 @@
       "summary": "Reserved"
     },
     {
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "summary": "Reserved"
+    },
+    {
       "start": "2027-07-24",
       "end": "2027-07-27",
       "summary": "Reserved"
@@ -87,8 +92,8 @@
       "summary": "Airbnb (Not available)"
     },
     {
-      "start": "2027-12-05",
-      "end": "2027-12-06",
+      "start": "2027-12-06",
+      "end": "2027-12-07",
       "summary": "Airbnb (Not available)"
     }
   ]
