@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:59:34.176420Z",
+  "updated": "2026-12-16T23:55:58.237621Z",
   "events": [
     {
       "start": "2026-12-15",
@@ -124,11 +124,6 @@
     {
       "start": "2027-07-03",
       "end": "2027-07-08",
-      "summary": "Airbnb (Not available)"
-    },
-    {
-      "start": "2027-12-16",
-      "end": "2027-12-17",
       "summary": "Airbnb (Not available)"
     }
   ]
