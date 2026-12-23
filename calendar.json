@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:31:28.895458Z",
+  "updated": "2026-12-23T20:32:13.019610Z",
   "events": [
     {
       "start": "2026-12-21",
@@ -19,11 +19,6 @@
     {
       "start": "2026-12-30",
       "end": "2027-01-03",
-      "summary": "Reserved"
-    },
-    {
-      "start": "2027-01-07",
-      "end": "2027-01-10",
       "summary": "Reserved"
     },
     {
@@ -57,6 +52,11 @@
       "summary": "Reserved"
     },
     {
+      "start": "2027-03-26",
+      "end": "2027-03-29",
+      "summary": "Reserved"
+    },
+    {
       "start": "2027-04-09",
       "end": "2027-04-11",
       "summary": "Reserved"
@@ -74,6 +74,11 @@
     {
       "start": "2027-05-21",
       "end": "2027-05-23",
+      "summary": "Reserved"
+    },
+    {
+      "start": "2027-05-28",
+      "end": "2027-05-30",
       "summary": "Reserved"
     },
     {
